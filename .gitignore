@@ -1,5 +1,8 @@
-dbt_packages/
-dbt_internal_packages/
-logs/
+generate_data.py
+generate_csv.py
+raw_events.csv
 target/
-.env
+logs/
+dbt_packages/
+*.pyc
+.DS_Store
