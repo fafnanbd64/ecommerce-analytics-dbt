@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ecommerce_analytics
+    schema: raw
+    tables:
+      - name: raw_events
+        description: "Raw clickstream events loaded from Python generator"
